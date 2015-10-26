@@ -13,7 +13,7 @@ For VS IDE proceed as follows:
 * Qt 5.4 (qt-opensource-windows-x86-msvc2013_64_opengl-5.4.0.exe)
 * OpenSceneGraph 3.2.1rc3
 * Visual Studio 2013
-For other IDE's, use CMake like the Linux version below.
+* For other IDE's, use CMake like the Linux version below.
 
 ## Linux
 CMake files and build instructions below are kindly provided by Bernd Hahnebach, bernd(at)bimstatik(dot)org
