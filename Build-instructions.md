@@ -1,4 +1,4 @@
-# Windows
+## Windows
 For VS IDE proceed as follows:
 
 * Install Qt (Desktop OpenGL version)
@@ -9,14 +9,13 @@ For VS IDE proceed as follows:
 * Type "devenv" to start VS.
 * Hit F7 to compile, F5 to run the debugger.
 
-
-## Tested with
+### Tested with
 * Qt 5.4 (qt-opensource-windows-x86-msvc2013_64_opengl-5.4.0.exe)
 * OpenSceneGraph? 3.2.1rc3 (http://svn.openscenegraph.org/osg/OpenSceneGraph/tags/OpenSceneGraph-3.2.1-rc3)
 * Visual Studio 2013
 For other IDE's, use CMake like the Linux version below.
 
-# Linux
+## Linux
 CMake files and build instructions below are kindly provided by Bernd Hahnebach, bernd(at)bimstatik(dot)org
 
 Packagelist
@@ -25,7 +24,7 @@ Tested on Debian Jessie
 * $ apt-get install libboost-dev libopenscenegraph-dev libqt4-dev
 Internal Carve of IfcPlusPlus? is used.
 
-## Build IfcPLusPlus
+### Build IfcPLusPlus
 Get source code and build as follows:
 
 $ svn checkout http://ifcplusplus.googlecode.com/svn/trunk/ ifcplusplus
