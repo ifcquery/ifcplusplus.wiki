@@ -1,8 +1,13 @@
 ## Windows
 For VS IDE proceed as follows:
 
+Library IfcPlusPlus.dll:
+* Open IfcPlusPlus.sln with VS.
+* Set path to boost as environment variable BOOST_DIR, or edit project settings.
+* Hit F7 to compile, F5 to run the debugger
+
+SimpleViewerExampleQt:
 * Install Qt (Desktop OpenGL version)
-* Download boost
 * Download [OpenSceneGraph](http://www.openscenegraph.org/), run CMake to build it and set the paths to Qt
 * Set environment variables for boost, Qt, OSG and your development environment with a script like this: [set_devenv64-VS2013.cmd](https://github.com/ifcquery/ifcplusplus/blob/master/set_devenv64-VS2013.cmd)
 * Create a shortcut with target type 'Windows Command Script' and target 'Drive:\path\to\workspace\set_devenv-VS2013.cmd' to be able to start the script with a click
@@ -11,9 +16,9 @@ For VS IDE proceed as follows:
 * Hit F7 to compile, F5 to run the debugger
 
 **Tested with**
-* Qt 5.4 (qt-opensource-windows-x86-msvc2013_64_opengl-5.4.0.exe)
-* OpenSceneGraph 3.2.1rc3
-* Visual Studio 2013
+* Qt 5.9 
+* OpenSceneGraph 3.10.1
+* Visual Studio 2015/2017
 * For other IDE's, use CMake like the Linux version below.
 
 ## Linux
@@ -34,5 +39,5 @@ $ cd build<br/>
 $ cmake ../<br/>
 $ make<br/>
 $ cd Release<br/>
-$ ./IfcPlusPlusViewer?<br/>
+$ ./examples/SimpleViewerExampleQt?<br/>
 Yeah, it runs on Linux !!!<br/>
