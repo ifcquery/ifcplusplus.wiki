@@ -22,22 +22,4 @@ SimpleViewerExampleQt:
 * For other IDE's, use CMake like the Linux version below.
 
 ## Linux
-CMake files and build instructions below are kindly provided by Bernd Hahnebach, bernd(at)bimstatik(dot)org<br/>
-
-Packagelist<br/>
-Tested on Debian Jessie<br/>
-$ apt-get install cmake subversion<br/>
-$ apt-get install libboost-dev libopenscenegraph-dev libqt4-dev<br/>
-Internal Carve of IFC++ is used.
-
-**Build IfcPLusPlus**<br/>
-Get source code and build as follows:<br/>
-$ svn checkout http://ifcplusplus.googlecode.com/svn/trunk/ ifcplusplus<br/>
-$ cd ifcplusplus<br/>
-$ mkdir build<br/>
-$ cd build<br/>
-$ cmake ../<br/>
-$ make<br/>
-$ cd Release<br/>
-$ ./examples/SimpleViewerExampleQt?<br/>
-Yeah, it runs on Linux !!!<br/>
+For building on Linux and other information, check out https://github.com/berndhahnebach/ifcplusplus/blob/master/README.md
